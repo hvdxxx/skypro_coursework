@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Caches and coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage_report/
+xmlcov/
+
+# Logs and generated reports
+logs/
+*.log
+report_*.csv
+spending_by_workday_report.csv
+reports/
+
+# Environment and IDE
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
